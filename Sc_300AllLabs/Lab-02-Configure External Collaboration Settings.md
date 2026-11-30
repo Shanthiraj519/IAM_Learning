@@ -29,14 +29,15 @@ Enable and secure external collaboration so approved guests can access the organ
 
 ## Screenshots
 <!-- Add your screenshots here -->
-- `<img width="1093" height="602" alt="image" src="https://github.com/user-attachments/assets/12a75a2b-f78d-47ad-9819-4d7b1ca2b096" />
+<img width="1093" height="602" alt="image" src="https://github.com/user-attachments/assets/12a75a2b-f78d-47ad-9819-4d7b1ca2b096" />
 /01-user-settings.png`
-- `<img width="1100" height="565" alt="image" src="https://github.com/user-attachments/assets/fd76a361-12c3-4e02-8a29-fa3f79f4ec78" />
+<img width="1100" height="565" alt="image" src="https://github.com/user-attachments/assets/fd76a361-12c3-4e02-8a29-fa3f79f4ec78" />
 /02-email-otp.png`
-- `<img width="862" height="598" alt="image" src="https://github.com/user-attachments/assets/b28f97e0-23a5-42c0-8ebc-27300e30b377" />
+<img width="862" height="598" alt="image" src="https://github.com/user-attachments/assets/b28f97e0-23a5-42c0-8ebc-27300e30b377" />
 /03-guest-access.png`
-- `<img width="985" height="580" alt="image" src="https://github.com/user-attachments/assets/987d0cc2-ff26-4bb9-b71c-b15b3758acb9" />
+<img width="985" height="580" alt="image" src="https://github.com/user-attachments/assets/987d0cc2-ff26-4bb9-b71c-b15b3758acb9" />
 /04-invite-settings.png`
+
 
 ## Tags
 `SC-300` `Microsoft Entra ID` `External Identities` `B2B` `Guest Access`
